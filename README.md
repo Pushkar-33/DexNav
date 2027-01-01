@@ -14,23 +14,23 @@ Designed for casual players, completionists, Nuzlocke runs, and shiny hunters, D
 
 ### Dashboard
 
-\<p align="center"> \<img src="screenshots/Dashboard.png" width="90%" alt="DexNav Dashboard"> \</p>
+<p align="center"> <img src="screenshots/Dashboard.png" width="90%" alt="DexNav Dashboard"> </p>
 
 ### Interactive Type Chart
 
-\<p align="center"> \<img src="screenshots/TypeChart.png" width="90%" alt="DexNav Type Chart"> \</p>
+<p align="center"> <img src="screenshots/TypeChart.png" width="90%" alt="DexNav Type Chart"> </p>
 
 ### GameDex
 
-\<p align="center">
-&#x20; \<img src="screenshots/GameDex.png" width="90%" alt="DexNav GameDex">
-\</p>
+<p align="center">
+&#x20; <img src="screenshots/GameDex.png" width="90%" alt="DexNav GameDex">
+</p>
 
 ### Pokédex
 
-\<p align="center">
-&#x20; \<img src="screenshots/PokeDex.png" width="90%" alt="DexNav Pokédex">
-\</p>
+<p align="center">
+&#x20; <img src="screenshots/PokeDex.png" width="90%" alt="DexNav Pokédex">
+</p>
 
 ---
 
